@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandra Elza Thomas</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --section: #F8F9FA;
+      --text: #1A1A1A;
+      --accent: #007BFF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header, section, footer {
+      padding: 64px 0;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 32px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      max-width: 680px;
+      margin-bottom: 16px;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      padding: 12px 16px;
+      font-size: 14px;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      color: var(--accent);
+    }
+
+    .proof {
+      margin-top: 24px;
+    }
+
+    .section-alt {
+      background: var(--section);
+    }
+
+    .projects {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .thumbnail {
+      background: #eee;
+      height: 240px;
+      border: 1px solid #ddd;
+    }
+
+    footer {
+      font-size: 14px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 32px; }
+      .container { padding: 0 16px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Sandra Elza Thomas — Information Systems Student</h1>
+
+      <p>
+        I am an Information Systems student at NJIT. I bridge my background in Commerce and Informatics Practices to build structured, data-driven business solutions.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#" class="btn btn-secondary">Resume</a>
+      </div>
+
+      <div class="proof mono">
+        NJIT (2026–) · CBSE (2025) · Commerce + Informatics
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Selected Work</h2>
+
+        <div class="projects">
+
+          <div class="card">
+            <div class="thumbnail"></div>
+            <h3>CBSE Informatics Practices Portfolio</h3>
+            <p>Built Python and SQL solutions for commerce-focused data problems.</p>
+            <div class="mono">Role: Student Developer</div>
+            <strong>Final 12th-grade system project</strong>
+            <a href="project-ip.html">Read Case Study →</a>
+          </div>
+
+          <div class="card">
+            <div class="thumbnail"></div>
+            <h3>Global Commerce Study</h3>
+            <p>Analyzed how business systems operate across international markets.</p>
+            <div class="mono">Role: Research & Analysis</div>
+            <strong>Cross-market system insights</strong>
+            <a href="project-ip.html">Read Case Study →</a>
+          </div>
+
+          <div class="card">
+            <div class="thumbnail"></div>
+            <h3>NJIT Systems Foundation</h3>
+            <p>Documenting core concepts in Information Systems and architecture.</p>
+            <div class="mono">Role: Student Research</div>
+            <strong>Ongoing systems learning</strong>
+            <a href="project-ip.html">Read Case Study →</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container">
+        <h2>About</h2>
+
+        <p>
+          First-year Information Systems student at NJIT with a foundation in Commerce and Informatics Practices. Focused on structured, data-driven problem solving.
+        </p>
+
+        <a href="#">Resume</a><br />
+        <a href="#">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Sandra Elza Thomas</p>
+      <p>Email</p>
+      <p>© 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
